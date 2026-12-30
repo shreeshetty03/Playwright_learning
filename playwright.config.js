@@ -19,7 +19,7 @@ const config = {
   
     timeout: 5000
   },
-  
+  // HTML report
   reporter: 'html',
   /* Shared settings for all the projects below. See https://playwright.dev/docs/api/class-testoptions. */
   use: {
@@ -29,6 +29,11 @@ const config = {
      browserName : 'webkit' safari*/
      //instead of giving npx playwright test --headed in terminal, you can directly set in configuration file
     headless : false,
+
+    //Need screenshot for every step
+    screenshot: 'on',
+    // detailed report
+    trace: 'retain-on-failure'
 
     
     
